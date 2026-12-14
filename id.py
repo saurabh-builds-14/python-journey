@@ -1,0 +1,6 @@
+name = input("What's your name? ").strip().title()
+print("Hello "+name)
+age = int(input("What's your age? "))
+pff = input("What's your profesion? ").strip()
+loc = input("Where do you live? ")
+print(f"Your name: {name}\nAge: {age}\nYou live in: {loc}\nYou are a: {pff}")
