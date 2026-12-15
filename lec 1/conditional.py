@@ -29,4 +29,5 @@ match n:
             print("Your ans is:",+(x%y))
     case _:
         print("Invalid input,plz recheck your option")
+    #day 2 program
     
