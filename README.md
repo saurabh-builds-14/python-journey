@@ -1,10 +1,12 @@
 # python-journey
 My Python learning journey.
-Day 1: a calculator and an ID card program.
- Day 2: a  good calculator with if else and case function and vote program.
- Day 3: Weather Checker (`weather_cli/weather_checker.py`) – A CLI tool to check weather conditions.
-Day 4:
-- **Looping Calculator:** Runs repeatedly with a `while` loop until you quit, uses `match`/`case` for operations, validates numbers and division by zero, and formats whole numbers cleanly without `.0`.
-- **Expense Tracker:** Store items as dictionaries inside a list so you can add entries, view numbered lists with `enumerate`, mark tasks complete, and calculate totals.
-- **Quiz Game:** Loops through a list of question-and-answer dictionaries, normalizes user input, tracks your score, and displays the final total.
-- **POS Order System:** Uses a dictionary for menu items and prices, collects selections in a cart list during a loop, and prints a receipt with the total cost at checkout.
+## Progress
+
+- **Day 1:** Basic calculator and an ID card program.
+- **Day 2:** Improved calculator (`if`/`else`, `match`/`case`, functions) and a voting program.
+- **Day 3:** Weather Checker (`weather_cli/weather_checker.py`) — CLI tool for checking weather conditions.
+- **Day 4:** Loops, Lists & Dictionaries
+  - **Looping Calculator:** Runs repeatedly in a `while` loop until quit, uses `match`/`case`, validates numeric input and division by zero, and formats whole numbers without `.0`.
+  - **Expense & Task Trackers:** Store items as dictionaries inside lists to add entries, display numbered items with `enumerate`, calculate expense totals, and mark tasks complete.
+  - **Quiz Game:** Iterates through question-and-answer dictionaries, normalizes input, tracks score, and shows the final result.
+  - **POS Order System:** Uses a menu dictionary for items and prices, collects selections in a cart list during a loop, and prints a receipt total at checkout.
