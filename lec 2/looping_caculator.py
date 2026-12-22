@@ -3,11 +3,11 @@ def format_num(value):
 
 
 while True:
-    choice = input("\n1: ADD | 2: SUB | 3: MUL | 4: DIV | q: Quit -> ").strip().lower()
+    choice = input("\n1: ADD | 2: SUB | 3: MUL | 4: DIV | 5: MOD | q: Quit -> ").strip().lower()
     if choice == "q":
         print("Goodbye!")
         break
-    if choice not in {"1", "2", "3", "4"}:
+    if choice not in {"1", "2", "3", "4","5"}:
         print("Invalid choice.")
         continue
 
@@ -30,5 +30,10 @@ while True:
                 print("Cannot divide by zero.")
                 continue
             ans = x / y
+        case "5":
+            if y == 0:
+                print("Cannot mod by zero")
+                continue
+            ans = x % y
 
     print(f"Answer: {format_num(ans)}")
